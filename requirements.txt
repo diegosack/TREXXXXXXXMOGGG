@@ -1,0 +1,6 @@
+gymnasium>=1.0
+numpy>=1.26
+torch>=2.2
+pygame-ce>=2.5
+playwright>=1.50
+pillow>=10.0
